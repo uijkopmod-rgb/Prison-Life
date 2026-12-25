@@ -1,2 +1,4 @@
 -- [[ ใครแกสคริปโดน 1 นํั้า ]]
-loadstring(game:HttpGet("https://api.flexozy.xyz/raw/kUwv4KVa"))()
+loadstring(game:HttpGet("https://api.flexozy.xyz/raw/VB8kRbUr"))()
+task.wait(16.3)
+loadstring(game:HttpGet("https://api.flexozy.xyz/raw/7LeHnYrf"))()
